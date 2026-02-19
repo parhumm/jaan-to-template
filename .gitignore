@@ -1,0 +1,54 @@
+# Secrets & credentials — PUBLIC REPO, never commit these
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.*
+.secret*
+*.p12
+*.pfx
+**/api_key*
+**/token.json
+**/service-account*.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build
+dist/
+build/
+.next/
+.turbo/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel
+.vercel/
+/.obsidian
+
+# Claude Code (skills tracked, settings/plans ignored)
+.claude/settings.json
+.claude/settings.local.json
+.claude/plans/
+
+# jaan-to plugin metrics (auto-generated)
+jaan-to/metrics/
